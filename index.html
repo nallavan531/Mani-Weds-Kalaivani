@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Invitation</title>
+  <style>
+    :root { --cream:#f8f2e9; --ink:#47382f; --gold:#b58b55; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family: Georgia, "Times New Roman", serif; background:var(--cream); color:var(--ink); }
+    .welcome {
+      min-height:100svh; display:grid; place-items:center; text-align:center;
+      padding:28px; background:radial-gradient(circle at 50% 45%, #fffdf8, #eadfce);
+    }
+    .welcome-inner { animation:fadeUp 1.1s ease both; }
+    .eyebrow { letter-spacing:.32em; text-transform:uppercase; font:12px Arial,sans-serif; color:#96764e; }
+    h1 { font-size:clamp(38px,8vw,76px); font-weight:400; margin:18px 0 30px; }
+    .open-btn, .map-btn {
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      text-decoration:none; border:1px solid var(--gold); color:var(--ink);
+      padding:13px 24px; border-radius:999px; background:transparent;
+      font:12px Arial,sans-serif; letter-spacing:.15em; text-transform:uppercase;
+      cursor:pointer; transition:.25s ease;
+    }
+    .open-btn:hover, .map-btn:hover { background:var(--gold); color:white; transform:translateY(-2px); }
+    #invitation { display:none; }
+    #invitation.show { display:block; animation:fadeIn .8s ease both; }
+    .hero { min-height:72svh; display:grid; place-items:center; text-align:center; padding:70px 22px;
+      background:linear-gradient(#f8f2e9dd,#f8f2e9dd), url("cover1.jpg") center/cover; }
+    .hero h2 { font-size:clamp(36px,7vw,64px); font-weight:400; margin:14px 0; }
+    .hero p { font:13px Arial,sans-serif; letter-spacing:.2em; text-transform:uppercase; }
+    .gallery { width:min(760px,100%); margin:auto; padding:20px 22px 70px; }
+    .photo-card { margin:0 auto 58px; text-align:center; opacity:0; transform:translateY(25px); transition:opacity .7s, transform .7s; }
+    .photo-card.visible { opacity:1; transform:translateY(0); }
+    .photo-card img { display:block; width:100%; max-height:720px; aspect-ratio:4/5; object-fit:; border-radius:4px; box-shadow:0 14px 35px #493a2a20; }
+    .photo-card h3 { font-weight:400; font-size:25px; margin:20px 0 14px; }
+    .map-btn { padding:11px 20px; font-size:11px; }
+    .footer { text-align:center; padding:38px 18px 55px; border-top:1px solid #d9cbb8; font:13px Arial,sans-serif; letter-spacing:.04em; }
+    .footer a { color:#9a7041; text-decoration:none; margin-left:7px; border-bottom:1px solid #c8a77e; padding-bottom:2px; }
+    .music-btn { position:fixed; z-index:5; right:20px; bottom:20px; width:54px; height:54px; border:0; border-radius:50%;
+      background:#fffaf2; box-shadow:0 5px 22px #35271e30; cursor:pointer; display:none; place-items:center; }
+    .music-btn img { width:28px; height:28px; object-fit:contain; }
+    .music-btn.active { outline:2px solid var(--gold); }
+    @keyframes fadeUp { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes fadeIn { from{opacity:0} to{opacity:1} }
+    @media (min-width:800px) { .gallery { padding-top:55px; } .photo-card { margin-bottom:85px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="welcome" id="welcome">
+      <div class="welcome-inner">
+        <div class="eyebrow">You are invited</div>
+        <h1>MANIGANDAN WETS KALAIVANI</h1>
+        <button class="open-btn" id="openInvitation">Open Invitation <span>→</span></button>
+      </div>
+    </section>
+
+    <section id="invitation">
+    
+    
+    
+      <header class="hero">
+        <div>
+          <div class="eyebrow">A special moment</div>
+          <h2>Let's join our function</h2>
+          <p>Scroll down to explore</p>
+          <div style="font-size:25px;color:#b58b55;margin-top:22px;">↓</div>
+        </div>
+      </header>
+
+      <div class="gallery">
+        <!-- Replace image1.jpg ... image5.jpg with your photos.
+             Replace each Google Maps URL with the correct venue/location link. -->
+        <article class="photo-card">
+        <!-- image1 -->
+          <img src="image1.jpg" alt="Invitation photo 1">
+          <h3>A Beautiful Beginning</h3>
+          
+          
+          
+        </article>
+        <article class="photo-card">
+          <!--image2 -->
+          <img src="image2.jpg" alt="Invitation photo 2">
+          <h3>A Moment to Remember</h3>
+        <!--  <a class="map-btn" href="https://maps.google.com/" target="_blank" rel="noopener">⌖ &nbsp; View Location</a> -->
+        </article>
+        <article class="photo-card">
+          <!-- image3 -->
+          <img src="image3.jpg" alt="Invitation photo 3">
+          <h3>With Love</h3>
+     <!--     <a class="map-btn" href="https://maps.google.com/" target="_blank" rel="noopener">⌖ &nbsp; View Location</a> -->
+        </article>
+        <article class="photo-card">
+          <!-- image4 -->
+          <img src="image4.jpg" alt="Invitation photo 4">
+          <h3>Join Our Celebration</h3>
+          
+          
+      <!--    <a class="map-btn" href="https://maps.google.com/" target="_blank" rel="noopener">⌖ &nbsp; View Location</a> -->
+        </article>
+        <article class="photo-card">
+          <!--image5 -->
+          <img src="image5.jpg" alt="Invitation photo 5">
+          <h7>Save date : 24-Dec-2026</h7>
+          
+          <h3>See You There</h3>
+          <a class="map-btn" href="https://maps.app.goo.gl/NBwkrvNPFRCDs3CMA" target="_blank" rel="noopener">⌖ &nbsp; View Location</a> 
+        </article>
+      </div>
+
+      <footer class="footer">
+        Made with love by
+        <a href="https://www.instagram.com/sasi_sweety_official/" target="_blank" rel="noopener">@sasi_sweety_official</a>
+      </footer>
+    </section>
+  </main>
+
+  <button class="music-btn" id="musicToggle" aria-label="Toggle music" title="Music on/off">
+    <img src="music-icon.jpg" alt="Music">
+  </button>
+  
+  <audio id="backgroundMusic" src="song.mp3" loop></audio>
+
+  <script>
+    const openButton = document.getElementById('openInvitation');
+    const welcome = document.getElementById('welcome');
+    const invitation = document.getElementById('invitation');
+    const musicButton = document.getElementById('musicToggle');
+    const music = document.getElementById('backgroundMusic');
+
+    openButton.addEventListener('click', () => {
+      welcome.style.display = 'none';
+      invitation.classList.add('show');
+      musicButton.style.display = 'grid';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    musicButton.addEventListener('click', async () => {
+      if (music.pause) {
+        try {
+          await music.play();
+          musicButton.classList.add('active');
+        } catch (error) {
+          alert('Please add your song file as song.mp3 and tap again.');
+        }
+      } else {
+        music.play();
+        musicButton.classList.remove('active');
+      }
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.photo-card').forEach(card => observer.observe(card));
+    
+    
+  </script>
+</body>
+</html>
